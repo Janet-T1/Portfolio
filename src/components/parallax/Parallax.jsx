@@ -17,7 +17,9 @@ const Parallax = () => {
 
             <div className= "parallaxText">
                 <motion.h1 style={{ y: yText }}> Welcome to My World! </motion.h1>
-                <motion.h2 style={{ y: yText }}> Scroll below to get to know me a little better. </motion.h2>
+                <motion.h2 style={{ y: yText }}>  Hey! My name is Janet. I am currently a Computer Science student at the University of Calgary,  </motion.h2>
+                <motion.h2 style={{ y: yText }}>  wrapping up my final semester. I love building technology that directly impacts people </motion.h2>
+                <motion.h2 style={{ y: yText }}>  in my community. Scroll below to check out my skills and latest projects! </motion.h2>
             </div>
             <motion.div className='mountains'></motion.div>
             <motion.div className='planets' style={{ y: yBg}}></motion.div>
