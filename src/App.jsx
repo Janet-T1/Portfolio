@@ -5,13 +5,13 @@ import Hero from "./components/hero/Hero";
 import Parallax from "./components/parallax/Parallax";
 import Portfolio from "./components/portfolio/Portfolio";
 import AboutMe from "./components/aboutme/AboutMe"; 
+import Skills from "./components/skills/Skills";
 //import WorkPara from "./components/workPara/WorkPara";
 import Cursor from "./components/cursor/Cursor"
 
 const App = () => {
   return (
     <div>
-
       <Cursor/> 
       <section id="Home">
         <Navbar />
@@ -19,12 +19,13 @@ const App = () => {
       </section>
   
       <section id="About Me">
-        <Parallax />
-        
+         <Parallax />
       </section>
 
       <section id="My Projects">
-        <div className="AboutMe"  style={{ background: "linear-gradient(180deg,  #111132,  #5C5675)" }}> <AboutMe/>  </div> 
+        <div style={{}}>  
+          <Skills />
+        </div>
       </section>
 
       {/* <section id="My Projects">
